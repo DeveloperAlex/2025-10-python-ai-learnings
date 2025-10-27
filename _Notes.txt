@@ -1,0 +1,15 @@
+
+source .venv/bin/activate
+
+
+Cmds i ran:
+- https://docs.astral.sh/uv/getting-started/installation/
+-- curl -LsSf https://astral.sh/uv/install.sh | sh
+- uv init
+- uv venv
+
+- uv --help
+
+uv add -r requirements.txt
+uv add ipykernel  # Jupyter Notebook
+

@@ -1,0 +1,21 @@
+langchain
+langchain-groq
+faiss-cpu
+tiktoken
+langchain-community
+langchain-openai
+chromadb
+sentence-transformers
+pypdf2  # Workaround for PyPDF deprecation issues
+python-dotenv
+
+pandas
+
+# Working with docx files
+python-docx
+docx2txt
+
+
+# Stuff I added
+# source .venv/bin/activate
+# langchain.schema
