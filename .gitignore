@@ -65,7 +65,7 @@ venv.bak/
 .python-version
 
 # VS Code
-.vscode/
+.vscode/*
 !.vscode/extensions.json
 
 # OS generated files
